@@ -1,0 +1,183 @@
+:root {
+  color-scheme: dark;
+  --bg: #0f1222;
+  --card: #191d34;
+  --text: #e5e9ff;
+  --muted: #aeb8ff;
+  --accent: #6d7dff;
+  --accent-hover: #8a96ff;
+  --danger: #ff6b6b;
+  --success: #4dd4ac;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: radial-gradient(circle at top, #1b2350, var(--bg) 55%);
+  color: var(--text);
+}
+
+.container {
+  width: min(1000px, 92vw);
+  margin: 2rem auto;
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #29305b;
+  border-radius: 16px;
+  padding: 1.2rem;
+  box-shadow: 0 12px 40px rgb(0 0 0 / 20%);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+.subtitle {
+  color: var(--muted);
+}
+
+.goal-form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+input,
+button {
+  border-radius: 10px;
+  border: 1px solid #3b447f;
+  padding: 0.65rem 0.75rem;
+  font: inherit;
+}
+
+input {
+  background: #101536;
+  color: var(--text);
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+  transition: background 0.16s ease;
+}
+
+button:hover {
+  background: var(--accent-hover);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+button.ghost {
+  background: transparent;
+  border-color: #5462b9;
+}
+
+button.ghost:hover {
+  background: #29336f;
+}
+
+.goal-list,
+.upgrade-list {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.goal-item,
+.upgrade-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  border: 1px solid #2f3870;
+  border-radius: 12px;
+  padding: 0.75rem;
+  background: #151a3c;
+}
+
+.goal-title,
+.upgrade-name {
+  margin-bottom: 0.3rem;
+}
+
+.goal-meta,
+.upgrade-desc {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.goal-actions,
+.upgrade-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.complete-btn {
+  background: var(--success);
+  border-color: #6df6ca;
+  color: #0f1f20;
+  font-weight: 700;
+}
+
+.complete-btn:hover {
+  background: #72e7c3;
+}
+
+.delete-btn {
+  border-color: #ae5a5a;
+  color: #ffd9d9;
+}
+
+.stats-card .points {
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+}
+
+.upgrade-level {
+  margin: 0;
+  color: #c6cdff;
+  font-size: 0.9rem;
+}
+
+.tower-preview {
+  margin-top: 1rem;
+  border-top: 1px solid #303a72;
+  padding-top: 1rem;
+}
+
+.tower-preview ul {
+  margin: 0;
+  padding-left: 1rem;
+}
+
+.hint {
+  margin-top: 0.8rem;
+  color: var(--muted);
+}
