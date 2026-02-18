@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Goal Defender</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>🎯 Goal Defender</h1>
+        <p class="subtitle">Turn real-life progress into tower defense power-ups.</p>
+
+        <form id="goal-form" class="goal-form">
+          <label>
+            Goal
+            <input id="goal-name" name="goal-name" type="text" maxlength="80" placeholder="Study 30 minutes" required />
+          </label>
+          <label>
+            Point reward
+            <input id="goal-points" name="goal-points" type="number" min="1" max="500" value="10" required />
+          </label>
+          <button type="submit">Add goal</button>
+        </form>
+
+        <ul id="goal-list" class="goal-list"></ul>
+      </section>
+
+      <section class="card stats-card">
+        <h2>⚡ Your Defense Build</h2>
+        <div class="points">Available points: <strong id="points">0</strong></div>
+
+        <div id="upgrade-list" class="upgrade-list"></div>
+
+        <div class="tower-preview">
+          <h3>Current tower stats</h3>
+          <ul>
+            <li>Damage: <strong id="damage-value">10</strong></li>
+            <li>Attack speed: <strong id="speed-value">1.00x</strong></li>
+            <li>Range: <strong id="range-value">100%</strong></li>
+            <li>Economy bonus: <strong id="economy-value">0%</strong></li>
+          </ul>
+          <p class="hint">Complete goals, earn points, spend points to survive tougher waves.</p>
+        </div>
+      </section>
+    </main>
+
+    <template id="goal-item-template">
+      <li class="goal-item">
+        <div>
+          <h3 class="goal-title"></h3>
+          <p class="goal-meta"></p>
+        </div>
+        <div class="goal-actions">
+          <button class="complete-btn">Complete</button>
+          <button class="delete-btn ghost">Delete</button>
+        </div>
+      </li>
+    </template>
+
+    <template id="upgrade-item-template">
+      <article class="upgrade-item">
+        <div>
+          <h3 class="upgrade-name"></h3>
+          <p class="upgrade-desc"></p>
+        </div>
+        <div class="upgrade-actions">
+          <p class="upgrade-level"></p>
+          <button class="upgrade-btn">Upgrade</button>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>

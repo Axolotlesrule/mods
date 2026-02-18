@@ -199,3 +199,23 @@ Don't know how? Watch [my tutorial](https://youtu.be/eF_uPVLCG-E?t=45).
 
 - [Technopig](https://modrinth.com/mod/technomodel)
   - Makes pigs named Technoblade wear a crown. Fly high
+
+---
+
+## Bonus: Goal Defender web app
+
+This repository now includes a small standalone app to track your personal goals and convert completed goals into upgrade points for tower-defense stats.
+
+### Run locally
+
+```bash
+python3 -m http.server 4173
+```
+
+Then open [http://localhost:4173](http://localhost:4173).
+
+### Files
+
+- `index.html` - app layout
+- `styles.css` - styling
+- `script.js` - goal tracking logic, point rewards, and upgrade system
